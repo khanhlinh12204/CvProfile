@@ -1,0 +1,161 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.TQ{
+    width: 100%;
+    height: 1000px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.TQ1{
+    width: 1200px;
+    margin: 0px auto;
+    height: 950px;
+    background-color: gray;
+}
+.a1{
+    display: flex;
+    width: 1100px;
+    height: 250px;
+
+}
+.a2{
+    width: 1100px;
+    height: 50px;
+    background-color: #019CDF ; 
+    display: flex;
+}
+.a3{
+    width: 1100px;
+    height: 500px;
+   
+    display: flex;
+}
+.TQ2{
+    width: 1100px;
+    margin: 0px auto;
+    height: 900px;
+    background-color: #fff;
+    transform: translate(2%,2%);
+}
+
+.anh{
+    background-color: #2D3E50 ;
+    width: 270px;
+    height: 250px;
+    border-top-right-radius: 20%;
+    
+}
+.anh1 img{
+       width: 180px;
+       height: 180px;
+       border-radius: 50%;
+       border: 3px solid #CCCCCC ;
+       float: left;
+       margin-top: 30px;
+       margin-left: 30px;
+}
+.vb1{
+    margin-left: 70px;
+    margin-top: 90px;
+    line-height: 3rem;
+}
+.vb1 h1{
+    font-size: 30px;
+    color: #019CDF;
+    
+}
+.icon{
+    display: flex;
+    margin-top: 15px;
+}
+.icon1{
+    margin-left: 110px;
+    color: #fff;
+}
+.vb2{
+    background-color: #2D3E50 ;
+    width: 270px;
+    height: 580px;
+    border-bottom-right-radius: 50px;
+   
+}
+.b1{
+    width: 270px;
+    height:200px ;
+    color: #019CDF;
+    margin-top: 40px;
+    margin-left: 5px;
+}
+
+.gach{
+    width: 240px;
+    border-bottom: 2px solid #019CDF;
+}
+.icon2{
+    line-height: 2rem;
+    margin-left: 10px;
+    font-size: 14px;
+}
+.vb3{
+    width: 1000px;
+    height: 600px;
+}
+.a5{
+    width: 810px;
+    height: 200px;
+   
+    margin-top: 40px;
+    margin-left: 10px;
+}
+.gach1{
+    border-bottom: 2px solid #019CDF;
+    width: 810px;
+
+}
+.a5 h1{
+    color: #019CDF;
+}
+.vb4{
+    color: #019CDF;
+    font-size: 17px;
+    margin-top: 10px;
+    line-height: 2rem;
+}
+.a6{
+    width: 810px;
+    height: 300px;
+    margin-left: 10px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 810px;
+}
+.bang{
+    margin-top: 20px;
+    color: #019CDF;
+}
+.h2 {
+    border: 2px solid #019CDF;
+    background-color: #019CDF;
+    color: #fff;
+}
+.h2 th{
+    margin-left: 10px;
+    text-align: center;
+    padding: 2px;
+    color: #fff;
+}
+table tr,th,td{
+    border: 1px solid #cacfd1;
+    text-align: center;
+    height: 30px;
+
+}
+table td,tr,th{
+    border-collapse: collapse;
+}
+.a6 h1{
+     color: #019CDF;
+}
